@@ -74,6 +74,6 @@ Deploy on cloud
 Mobile application
 Improve model accuracy
 
-👤 Author
-Kanish Thakkar
+👤 Author:
+Kanish Thakkar,
 Mohit Bhatia
